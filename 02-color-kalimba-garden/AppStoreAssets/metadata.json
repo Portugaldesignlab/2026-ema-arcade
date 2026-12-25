@@ -1,0 +1,19 @@
+{
+  "appName": "Color Kalimba Garden",
+  "subtitle": "Colors & Thumb Piano for Kids",
+  "bundleId": "com.ema2026.colorkalimbagarden",
+  "platforms": [
+    "iPadOS 17+",
+    "macOS 14+"
+  ],
+  "universalPurchase": true,
+  "primaryCategory": "Education",
+  "secondaryCategory": "Music",
+  "kidsCategoryAgeBand": "Ages 5 & Under",
+  "ageRating": "4+",
+  "privacyLabel": "Data Not Collected",
+  "promotionalText": "Pluck glowing rainbow kalimba tines to bloom musical flowers! Ad-free sensory play for iPad & Mac.",
+  "keywords": "toddler,colors,kalimba,music,garden,sensory,kids,baby,montessori,ipad,mac,preschool",
+  "description": "Color Kalimba Garden invites toddlers to explore colors through the soothing acoustic shimmer of a wooden thumb piano. Each colorful tine blooms a matching flower and speaks its color warmly, while combining two tines creates magical secondary-color chords. Built for iPad and Mac with zero ads, zero data collection, 100% offline play, and a Parental Gate.",
+  "musicalPlateAsset": "AppStoreAssets/musical-plate.jpg"
+}

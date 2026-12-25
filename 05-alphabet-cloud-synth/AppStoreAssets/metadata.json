@@ -1,0 +1,19 @@
+{
+  "appName": "Alphabet Cloud Synth",
+  "subtitle": "ABC Phonics & Lullaby Chimes",
+  "bundleId": "com.ema2026.alphabetcloudsynth",
+  "platforms": [
+    "iPadOS 17+",
+    "macOS 14+"
+  ],
+  "universalPurchase": true,
+  "primaryCategory": "Education",
+  "secondaryCategory": "Music",
+  "kidsCategoryAgeBand": "Ages 5 & Under",
+  "ageRating": "4+",
+  "privacyLabel": "Data Not Collected",
+  "promotionalText": "Glide across pastel letter clouds to hear warm phonics & lullaby chimes! Ad-free for iPad & Mac.",
+  "keywords": "toddler,alphabet,abc,phonics,lullaby,music,kids,sensory,montessori,ipad,mac,preschool",
+  "description": "Alphabet Cloud Synth pairs early letter recognition and phonics with soothing celesta lullaby chimes. Toddlers tap or glide across glowing letter clouds to hear warm letter sounds while pastel balloons float across a twilight sky. Universal for iPad and Mac, 100% offline, zero ads, and built for Apple's Kids Category.",
+  "musicalPlateAsset": "AppStoreAssets/musical-plate.jpg"
+}

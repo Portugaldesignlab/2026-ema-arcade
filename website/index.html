@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 EMA — Musical &amp; Sensory Games for Toddlers (iPad &amp; macOS)</title>
+  <meta name="description" content="Five original, ad-free Montessori musical and sensory educational games for toddlers on iPad and Mac. Try every rendered musical plate live in your browser." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">♪</span>
+        <span>2026 EMA <small>Musical Play</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#games">5 Musical Plates</a>
+        <a href="#studio-playground">Live Play</a>
+        <a href="#parents">For Parents</a>
+        <a href="/privacy">Kids Privacy</a>
+        <a href="/support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill-row">
+            <span class="pill">iPadOS 17+ &amp; macOS 14+</span>
+            <span class="pill pill-sage">App Store Kids · Ages 5 &amp; Under</span>
+            <span class="pill pill-warm">Zero Ads · 100% Offline</span>
+          </div>
+          <h1>Five original musical worlds crafted for toddler senses.</h1>
+          <p class="hero-lead">
+            Warm Montessori wooden instruments, plush storybook friends, and zero-fail pentatonic harmony —
+            designed to nurture counting, colors, shapes, animal timbres, and early phonics on iPad and Mac.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#studio-playground">Play the Musical Plates Live</a>
+            <a class="btn btn-secondary" href="#games">Explore All 5 Apps</a>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <figure class="hero-plate-card">
+            <img src="/plates/01-number-marimba.jpg" alt="Number Marimba 3D rendered wooden musical plate with plush teddy bear" fetchpriority="high" />
+            <figcaption>
+              <strong>Flagship Suite · 2026 EMA</strong>
+              <span>Universal Purchase for iPad &amp; Mac</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="studio-playground" class="playground-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Interactive Web Audio Preview</span>
+            <h2>Tap &amp; Play Every Rendered Musical Plate</h2>
+          </div>
+          <label class="voice-toggle">
+            <input type="checkbox" id="voice-toggle" checked />
+            <span>Spoken toddler voice labels</span>
+          </label>
+        </div>
+
+        <div class="plate-tabs" role="tablist" aria-label="Choose a musical game plate" id="plate-tabs"></div>
+
+        <div class="active-plate-stage" id="active-plate-stage">
+          <div class="stage-visual">
+            <img id="stage-image" src="/plates/01-number-marimba.jpg" alt="Active game musical plate" />
+            <div class="stage-badge" id="stage-badge">01 · Counting 1–10</div>
+          </div>
+          <div class="stage-controls">
+            <div class="stage-meta">
+              <h3 id="stage-title">Number Marimba</h3>
+              <p id="stage-desc"></p>
+              <div class="meta-chips" id="stage-chips"></div>
+            </div>
+            <div class="pad-grid" id="pad-grid" aria-live="polite"></div>
+            <p class="stage-hint">Tip: Tap any pad (or press number keys 1–6 on your Mac keyboard) to hear pentatonic audio + spoken learning cues.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="games" class="games-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">App Store Lineup</span>
+            <h2>The Complete 5-Game Collection</h2>
+          </div>
+        </div>
+        <div class="games-grid" id="games-grid"></div>
+      </div>
+    </section>
+
+    <section id="parents" class="parents-section">
+      <div class="container">
+        <div class="parents-card">
+          <div>
+            <span class="eyebrow">App Store Guideline 1.3 · Kids Category</span>
+            <h2>Built for Peace of Mind</h2>
+            <p>
+              Every 2026 EMA app is engineered from day one for Apple’s strictest Kids Category standards:
+              zero third-party analytics, zero ads, zero tracking, soft-knee audio limiting for sensitive ears,
+              and a spelled-word Parental Gate guarding every external link.
+            </p>
+          </div>
+          <ul class="trust-list">
+            <li><strong>Universal Purchase</strong><span>Buy once on App Store — play seamlessly on both iPad and Mac.</span></li>
+            <li><strong>Data Not Collected</strong><span>100% offline play with empty PrivacyInfo.xcprivacy data collection.</span></li>
+            <li><strong>Pentatonic Harmony</strong><span>Impossible to play a harsh note — every multi-finger chord sounds warm.</span></li>
+            <li><strong>Montessori Pacing</strong><span>Zero timers, zero failure buzzers, calm tactile studio aesthetics.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 EMA Musical Play Studio · iPadOS &amp; macOS Educational Apps</p>
+      <div class="footer-links">
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/support">App Support</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "appName": "Animal Orchestra Pond",
+  "subtitle": "Animal Sounds & Mini Symphony",
+  "bundleId": "com.ema2026.animalorchestrapond",
+  "platforms": [
+    "iPadOS 17+",
+    "macOS 14+"
+  ],
+  "universalPurchase": true,
+  "primaryCategory": "Education",
+  "secondaryCategory": "Music",
+  "kidsCategoryAgeBand": "Ages 5 & Under",
+  "ageRating": "4+",
+  "privacyLabel": "Data Not Collected",
+  "promotionalText": "Conduct a cozy pond orchestra with Bear, Duck, Turtle, Frog & Owl! Ad-free musical play for iPad & Mac.",
+  "keywords": "toddler,animals,orchestra,sounds,music,kids,pond,sensory,montessori,ipad,mac,preschool",
+  "description": "Animal Orchestra Pond brings adorable plush friends together on sunlit lily pads. Tap Bear on cello, Duck on flute, Turtle on steel drum, Frog on bass, or Owl on chimes to layer a cheerful symphony. Designed for iPad and Mac with zero ads, zero tracking, 100% offline play, and a secure Parental Gate.",
+  "musicalPlateAsset": "AppStoreAssets/musical-plate.jpg"
+}

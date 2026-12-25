@@ -1,0 +1,19 @@
+{
+  "appName": "Shape Drum Workshop",
+  "subtitle": "Shapes & Rhythm Percussion",
+  "bundleId": "com.ema2026.shapedrumworkshop",
+  "platforms": [
+    "iPadOS 17+",
+    "macOS 14+"
+  ],
+  "universalPurchase": true,
+  "primaryCategory": "Education",
+  "secondaryCategory": "Music",
+  "kidsCategoryAgeBand": "Ages 5 & Under",
+  "ageRating": "4+",
+  "privacyLabel": "Data Not Collected",
+  "promotionalText": "Every wooden shape is a real drum! Tap circles, triangles, squares & stars in ad-free musical play.",
+  "keywords": "toddler,shapes,drums,rhythm,percussion,kids,music,sensory,montessori,ipad,mac,preschool",
+  "description": "Shape Drum Workshop transforms classic wooden shape play into a vibrant toddler percussion table. Tap the Circle Bongo, Triangle Chime, Square Cajon, Star Tambourine, and Heart Woodblock to discover geometry through rhythm. Universal for iPad and Mac, 100% offline, zero ads, and compliant with Apple's Kids Category.",
+  "musicalPlateAsset": "AppStoreAssets/musical-plate.jpg"
+}

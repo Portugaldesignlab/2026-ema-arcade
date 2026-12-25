@@ -1,0 +1,19 @@
+{
+  "appName": "Number Marimba",
+  "subtitle": "Toddler Counting & Music 1-10",
+  "bundleId": "com.ema2026.numbermarimba",
+  "platforms": [
+    "iPadOS 17+",
+    "macOS 14+"
+  ],
+  "universalPurchase": true,
+  "primaryCategory": "Education",
+  "secondaryCategory": "Music",
+  "kidsCategoryAgeBand": "Ages 5 & Under",
+  "ageRating": "4+",
+  "privacyLabel": "Data Not Collected",
+  "promotionalText": "Tap warm wooden marimba keys 1 to 10! Safe, ad-free musical counting play for iPad and Mac.",
+  "keywords": "toddler,numbers,counting,marimba,xylophone,kids,music,montessori,sensory,ipad,mac,preschool",
+  "description": "Number Marimba turns early counting into pure musical joy for toddlers ages 18 months to 4 years. Every wooden key is tuned to a warm C-major pentatonic scale so every tap sounds harmonious. Tap a number from 1 to 10 to hear its resonant marimba tone, friendly spoken number, and watch matching musical critters dance. Designed for iPad and Mac with zero ads, zero tracking, 100% offline play, and a secure Parental Gate.",
+  "musicalPlateAsset": "AppStoreAssets/musical-plate.jpg"
+}
