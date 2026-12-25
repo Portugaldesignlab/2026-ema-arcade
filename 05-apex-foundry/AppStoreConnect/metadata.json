@@ -1,0 +1,36 @@
+{
+  "appName": "Apex Foundry",
+  "subtitle": "Vertical Run-and-Gun Spire",
+  "bundleId": "com.emanuelmaia.apexfoundry",
+  "sku": "EMA2026-APEX-FOUNDRY",
+  "version": "1.0.0",
+  "buildNumber": "1",
+  "platforms": [
+    "iPadOS 17.0+",
+    "macOS 14.0+"
+  ],
+  "primaryCategory": "Games > Arcade",
+  "secondaryCategory": "Games > Action",
+  "ageRating": "9+ (Infrequent/Mild Cartoon or Fantasy Violence)",
+  "priceTier": "Free (or $2.99 Premium Arcade)",
+  "promotionalText": "Conveyor girders meet plasma firepower! Climb the neon clockwork spire, launch off spring pads, and shatter the Core Sentinel!",
+  "keywords": "arcade,platformer,shooter,vertical,retro,cyber,foundry,boss,ipad,macos,offline",
+  "description": "Apex Foundry fuses vertical tower climbing with high-energy run-and-gun combat, built natively for iPad and macOS.\n\nBattle your way upward across moving conveyor decks, bounce off high-velocity spring pads, unleash Overdrive EMP shockwaves against hovering drone swarms, and destroy the Core Sentinel guarding the spire crown.\n\nFEATURES:\n\u2022 Hybrid vertical platforming + plasma run-and-gun combat\n\u2022 Moving conveyor girders, spring pads, and Overdrive EMP shockwave special\n\u2022 3 Escalating Clockwork Spire Floors\n\u2022 Keyboard, Game Controller, and iPad Touch Arcade Pad support\n\u2022 100% Offline, privacy-first, no ads or in-app purchases",
+  "urls": {
+    "marketingUrl": "https://ema-2026-arcade.vercel.app/games/apex-foundry",
+    "supportUrl": "https://ema-2026-arcade.vercel.app/support",
+    "privacyPolicyUrl": "https://ema-2026-arcade.vercel.app/privacy"
+  },
+  "appPrivacy": {
+    "dataNotCollected": true,
+    "tracking": false,
+    "accessedApiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults (CA92.1 - Local High Scores)"
+    ]
+  },
+  "exportCompliance": {
+    "usesEncryption": false,
+    "itsAppUsesNonExemptEncryption": false
+  },
+  "copyright": "2026 EMA Studio"
+}

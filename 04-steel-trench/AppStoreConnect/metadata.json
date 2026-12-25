@@ -1,0 +1,36 @@
+{
+  "appName": "Steel Trench",
+  "subtitle": "Armored Mini-Tank Assault",
+  "bundleId": "com.emanuelmaia.steeltrench",
+  "sku": "EMA2026-STEEL-TRENCH",
+  "version": "1.0.0",
+  "buildNumber": "1",
+  "platforms": [
+    "iPadOS 17.0+",
+    "macOS 14.0+"
+  ],
+  "primaryCategory": "Games > Action",
+  "secondaryCategory": "Games > Arcade",
+  "ageRating": "9+ (Infrequent/Mild Cartoon or Fantasy Violence)",
+  "priceTier": "Free (or $2.99 Premium Arcade)",
+  "promotionalText": "Pilot the nimble Iron Beetle mini-tank or eject on foot to rescue captive engineers and demolish the Rail-Cannon Boss Train!",
+  "keywords": "tank,arcade,action,retro,mech,shooter,bunker,boss,ipad,macos,controller,offline",
+  "description": "Steel Trench puts you in the cockpit of the Iron Beetle \u2014 an agile, jumping mini-tank armed with a Vulcan turret and heavy arc cannon.\n\nStorm subterranean artillery trenches, rescue captive engineers for bonus shells and armor repairs, eject on foot with a single button for nimble dodging, and face the armored Rail-Cannon Train at the end of every trench!\n\nFEATURES:\n\u2022 Unique Tank + On-Foot Eject/Board gameplay mechanic\n\u2022 3 Armored Trench Stages with Gun Bunkers, Scout Drones, and Rail-Cannon Boss Trains\n\u2022 60 FPS SpriteKit engine with synthesized arcade audio\n\u2022 Full Keyboard, Controller, and iPad Touch Arcade Pad support\n\u2022 Zero ads, zero tracking, 100% offline",
+  "urls": {
+    "marketingUrl": "https://ema-2026-arcade.vercel.app/games/steel-trench",
+    "supportUrl": "https://ema-2026-arcade.vercel.app/support",
+    "privacyPolicyUrl": "https://ema-2026-arcade.vercel.app/privacy"
+  },
+  "appPrivacy": {
+    "dataNotCollected": true,
+    "tracking": false,
+    "accessedApiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults (CA92.1 - Local High Scores)"
+    ]
+  },
+  "exportCompliance": {
+    "usesEncryption": false,
+    "itsAppUsesNonExemptEncryption": false
+  },
+  "copyright": "2026 EMA Studio"
+}

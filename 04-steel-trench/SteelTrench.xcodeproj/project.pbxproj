@@ -1,0 +1,433 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		275C4CBDD9E9592AFE6CEA8B /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291BDF2DB2CBF0D81AB2D303 /* InputController.swift */; };
+		431E0A80A0EF8FD6A6FBB837 /* SteelTrenchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20234DE5095B54B3957109E1 /* SteelTrenchApp.swift */; };
+		462DD195A4E132BECF4ECDC3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B0C2F6E0A2476BC9C02BCC9B /* PrivacyInfo.xcprivacy */; };
+		492F708385C8FEE2B800F8F5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0CEA79E8A7013BE43EEB686 /* Assets.xcassets */; };
+		5A57FFCA503C5446FA1D6928 /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 291BDF2DB2CBF0D81AB2D303 /* InputController.swift */; };
+		7EAC1DE90A988F9640D3EAAC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A0CEA79E8A7013BE43EEB686 /* Assets.xcassets */; };
+		8915B47B1C57DCEC57766F78 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3713678E82D3A85F9C4B9BF /* SoundEngine.swift */; };
+		A7E931F839695B46732E1C61 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9094FF3081857EA967D846E /* ContentView.swift */; };
+		A91EBCD9CCD507256B57D8FE /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = B0C2F6E0A2476BC9C02BCC9B /* PrivacyInfo.xcprivacy */; };
+		B40A3F308ABFB899BD96B239 /* SteelTrenchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20234DE5095B54B3957109E1 /* SteelTrenchApp.swift */; };
+		B9C7CCAC14359D303D87461D /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D1A3F90509CCBF155DFFD5F /* GameScene.swift */; };
+		E64DA7BDF1CAE3079C4EDFF3 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D1A3F90509CCBF155DFFD5F /* GameScene.swift */; };
+		F5234E439E9F655191FE7370 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3713678E82D3A85F9C4B9BF /* SoundEngine.swift */; };
+		F809DA5733308842FF41D06C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9094FF3081857EA967D846E /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		20234DE5095B54B3957109E1 /* SteelTrenchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SteelTrenchApp.swift; sourceTree = "<group>"; };
+		291BDF2DB2CBF0D81AB2D303 /* InputController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputController.swift; sourceTree = "<group>"; };
+		3D1A3F90509CCBF155DFFD5F /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		538D642673DCF56851B32FCC /* SteelTrench_macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SteelTrench_macOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BF0A042E0A5C8F7EB2ED4D5 /* SteelTrench_iPadOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = SteelTrench_iPadOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0CEA79E8A7013BE43EEB686 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B0C2F6E0A2476BC9C02BCC9B /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		C9094FF3081857EA967D846E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E3713678E82D3A85F9C4B9BF /* SoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEngine.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5C5B4D1DD1A6201DEE682AA5 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				C9094FF3081857EA967D846E /* ContentView.swift */,
+				3D1A3F90509CCBF155DFFD5F /* GameScene.swift */,
+				291BDF2DB2CBF0D81AB2D303 /* InputController.swift */,
+				E3713678E82D3A85F9C4B9BF /* SoundEngine.swift */,
+				20234DE5095B54B3957109E1 /* SteelTrenchApp.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		86F02C12EC4F8C6FC4D09210 = {
+			isa = PBXGroup;
+			children = (
+				BF40B7CB18F19AC0BCD2B83D /* Resources */,
+				5C5B4D1DD1A6201DEE682AA5 /* Sources */,
+				B5B958FF545A02F76F097C53 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B5B958FF545A02F76F097C53 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5BF0A042E0A5C8F7EB2ED4D5 /* SteelTrench_iPadOS.app */,
+				538D642673DCF56851B32FCC /* SteelTrench_macOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BF40B7CB18F19AC0BCD2B83D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A0CEA79E8A7013BE43EEB686 /* Assets.xcassets */,
+				B0C2F6E0A2476BC9C02BCC9B /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		63AB9560B980D0D9E7AD3770 /* SteelTrench_macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3C71D09F7D2A9CC2DA361804 /* Build configuration list for PBXNativeTarget "SteelTrench_macOS" */;
+			buildPhases = (
+				C195301A21FD6C5CF223A1CE /* Sources */,
+				71108965CBDB15FE69BAEF31 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SteelTrench_macOS;
+			packageProductDependencies = (
+			);
+			productName = SteelTrench_macOS;
+			productReference = 538D642673DCF56851B32FCC /* SteelTrench_macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D6B3C89535E306DA85FA8044 /* SteelTrench_iPadOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD790A52DC66B9A0C91894BC /* Build configuration list for PBXNativeTarget "SteelTrench_iPadOS" */;
+			buildPhases = (
+				E599DDD7490E621815C5A50E /* Sources */,
+				DAB1C94A37AE0CA08A2019F2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SteelTrench_iPadOS;
+			packageProductDependencies = (
+			);
+			productName = SteelTrench_iPadOS;
+			productReference = 5BF0A042E0A5C8F7EB2ED4D5 /* SteelTrench_iPadOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		42EEF99E2EC96E6C81CCE85E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					63AB9560B980D0D9E7AD3770 = {
+						ProvisioningStyle = Automatic;
+					};
+					D6B3C89535E306DA85FA8044 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 97BF911B4A56503F9E720AF2 /* Build configuration list for PBXProject "SteelTrench" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 86F02C12EC4F8C6FC4D09210;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B5B958FF545A02F76F097C53 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				63AB9560B980D0D9E7AD3770 /* SteelTrench_macOS */,
+				D6B3C89535E306DA85FA8044 /* SteelTrench_iPadOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		71108965CBDB15FE69BAEF31 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7EAC1DE90A988F9640D3EAAC /* Assets.xcassets in Resources */,
+				462DD195A4E132BECF4ECDC3 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAB1C94A37AE0CA08A2019F2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				492F708385C8FEE2B800F8F5 /* Assets.xcassets in Resources */,
+				A91EBCD9CCD507256B57D8FE /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C195301A21FD6C5CF223A1CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7E931F839695B46732E1C61 /* ContentView.swift in Sources */,
+				E64DA7BDF1CAE3079C4EDFF3 /* GameScene.swift in Sources */,
+				275C4CBDD9E9592AFE6CEA8B /* InputController.swift in Sources */,
+				F5234E439E9F655191FE7370 /* SoundEngine.swift in Sources */,
+				431E0A80A0EF8FD6A6FBB837 /* SteelTrenchApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E599DDD7490E621815C5A50E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F809DA5733308842FF41D06C /* ContentView.swift in Sources */,
+				B9C7CCAC14359D303D87461D /* GameScene.swift in Sources */,
+				5A57FFCA503C5446FA1D6928 /* InputController.swift in Sources */,
+				8915B47B1C57DCEC57766F78 /* SoundEngine.swift in Sources */,
+				B40A3F308ABFB899BD96B239 /* SteelTrenchApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0407653CFA5F47A94AD582A4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.steeltrench;
+				PRODUCT_NAME = SteelTrench;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		9D923D75ED216992A03A9512 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B286573C5FF65620B0237B90 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		DD64338B5D90BE25B101F1F5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.steeltrench;
+				PRODUCT_NAME = SteelTrench;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		E4481A1E79852D681F37947E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.steeltrench;
+				PRODUCT_NAME = SteelTrench;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		FDA1E692D68711E7AF888D66 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.steeltrench;
+				PRODUCT_NAME = SteelTrench;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3C71D09F7D2A9CC2DA361804 /* Build configuration list for PBXNativeTarget "SteelTrench_macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD64338B5D90BE25B101F1F5 /* Debug */,
+				E4481A1E79852D681F37947E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		97BF911B4A56503F9E720AF2 /* Build configuration list for PBXProject "SteelTrench" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B286573C5FF65620B0237B90 /* Debug */,
+				9D923D75ED216992A03A9512 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AD790A52DC66B9A0C91894BC /* Build configuration list for PBXNativeTarget "SteelTrench_iPadOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0407653CFA5F47A94AD582A4 /* Debug */,
+				FDA1E692D68711E7AF888D66 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 42EEF99E2EC96E6C81CCE85E /* Project object */;
+}

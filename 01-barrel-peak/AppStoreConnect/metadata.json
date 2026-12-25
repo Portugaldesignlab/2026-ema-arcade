@@ -1,0 +1,36 @@
+{
+  "appName": "Barrel Peak",
+  "subtitle": "Retro Foundry Vertical Climber",
+  "bundleId": "com.emanuelmaia.barrelpeak",
+  "sku": "EMA2026-BARREL-PEAK",
+  "version": "1.0.0",
+  "buildNumber": "1",
+  "platforms": [
+    "iPadOS 17.0+",
+    "macOS 14.0+"
+  ],
+  "primaryCategory": "Games > Arcade",
+  "secondaryCategory": "Games > Action",
+  "ageRating": "4+",
+  "priceTier": "Free (or $2.99 Premium Arcade)",
+  "promotionalText": "Climb steel girders, dodge rolling oil drums, grab the Power Hammer, and rescue the golden canary across 3 escalating foundry stages!",
+  "keywords": "arcade,platformer,retro,climber,foundry,barrels,ladders,ipad,macos,controller,offline,pixel",
+  "description": "Barrel Peak is a pure, skill-driven vertical arcade platformer crafted natively for iPad and macOS.\n\nAscend slanted steel girders and cyan foundry ladders while the Goliath Automaton hurls rolling oil drums down the tower. Time your jumps for +100 leap bonuses, grab the glowing Power Hammer to smash drums into sparks, and reach the Mechanical Canary at the summit!\n\nFEATURES:\n\u2022 3 Escalating Foundry Stages with steeper girders and faster barrel storms\n\u2022 Native 60 FPS SpriteKit gameplay with procedural chiptune audio\n\u2022 Full Keyboard, Game Controller (MFi / PlayStation / Xbox), and iPad Touch Arcade Pad support\n\u2022 100% Offline \u2014 zero ads, zero tracking, zero data collection\n\u2022 Local High Score persistence",
+  "urls": {
+    "marketingUrl": "https://ema-2026-arcade.vercel.app/games/barrel-peak",
+    "supportUrl": "https://ema-2026-arcade.vercel.app/support",
+    "privacyPolicyUrl": "https://ema-2026-arcade.vercel.app/privacy"
+  },
+  "appPrivacy": {
+    "dataNotCollected": true,
+    "tracking": false,
+    "accessedApiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults (CA92.1 - Local High Scores)"
+    ]
+  },
+  "exportCompliance": {
+    "usesEncryption": false,
+    "itsAppUsesNonExemptEncryption": false
+  },
+  "copyright": "2026 EMA Studio"
+}

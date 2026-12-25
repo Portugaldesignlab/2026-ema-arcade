@@ -399,7 +399,7 @@ final class GameScene: SKScene {
             let b = barrels[i]
             b.node.zRotation -= b.vx * CGFloat(dt) * 0.05
             b.vy -= 980 * CGFloat(dt)
-            var bx = b.node.position.x + b.vx * CGFloat(dt)
+            let bx = b.node.position.x + b.vx * CGFloat(dt)
             var by = b.node.position.y + b.vy * CGFloat(dt)
 
             // Platform riding

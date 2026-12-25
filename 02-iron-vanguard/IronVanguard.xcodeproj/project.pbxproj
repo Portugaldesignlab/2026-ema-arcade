@@ -1,0 +1,433 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0DDD918EF88619FB09E19CC2 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0B448075F4DE9B4DEC45326A /* Assets.xcassets */; };
+		26A5214C02A5E93B87F6527A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C90446FFB74C9B99BE3397 /* ContentView.swift */; };
+		393A12896C080EAD09466B9E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7B89FAE710B956DB499C9F24 /* PrivacyInfo.xcprivacy */; };
+		3CC9ED756B9713C9736BE9A2 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E017603546A19A30B70F32 /* GameScene.swift */; };
+		4BCB198CCB581EAFB56E9723 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1441593645D52E7A31E0581 /* SoundEngine.swift */; };
+		7B9C045D497601853880E478 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1E017603546A19A30B70F32 /* GameScene.swift */; };
+		7D52C632E3460A293B53497B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83C90446FFB74C9B99BE3397 /* ContentView.swift */; };
+		A8C18541316A85B4A2C551AC /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1441593645D52E7A31E0581 /* SoundEngine.swift */; };
+		B75A6D2500C7CE4EA4A151A6 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 7B89FAE710B956DB499C9F24 /* PrivacyInfo.xcprivacy */; };
+		B812016EAA2991A7C7D0A000 /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A81BA26EDF38035264F4C70 /* InputController.swift */; };
+		B9E72369FBD4970257F733C2 /* IronVanguardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E97FD31F5D33FE041BB93035 /* IronVanguardApp.swift */; };
+		CEF58162FC0450AAF53A363D /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A81BA26EDF38035264F4C70 /* InputController.swift */; };
+		E43172C201BA1E2BB499575A /* IronVanguardApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E97FD31F5D33FE041BB93035 /* IronVanguardApp.swift */; };
+		E5408D4FF2CE457D059BA5B8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0B448075F4DE9B4DEC45326A /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0A81BA26EDF38035264F4C70 /* InputController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputController.swift; sourceTree = "<group>"; };
+		0B448075F4DE9B4DEC45326A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		67BD43291083AEE0B31AD526 /* IronVanguard_macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = IronVanguard_macOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7B89FAE710B956DB499C9F24 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		83C90446FFB74C9B99BE3397 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		998C5BEF2592527D318D17B4 /* IronVanguard_iPadOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = IronVanguard_iPadOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A1441593645D52E7A31E0581 /* SoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEngine.swift; sourceTree = "<group>"; };
+		E97FD31F5D33FE041BB93035 /* IronVanguardApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IronVanguardApp.swift; sourceTree = "<group>"; };
+		F1E017603546A19A30B70F32 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		27F51B0571C067E469B31989 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0B448075F4DE9B4DEC45326A /* Assets.xcassets */,
+				7B89FAE710B956DB499C9F24 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		5A48E591C5506317D65B6FB9 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				83C90446FFB74C9B99BE3397 /* ContentView.swift */,
+				F1E017603546A19A30B70F32 /* GameScene.swift */,
+				0A81BA26EDF38035264F4C70 /* InputController.swift */,
+				E97FD31F5D33FE041BB93035 /* IronVanguardApp.swift */,
+				A1441593645D52E7A31E0581 /* SoundEngine.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		838655CCE7F08C39422D0229 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				998C5BEF2592527D318D17B4 /* IronVanguard_iPadOS.app */,
+				67BD43291083AEE0B31AD526 /* IronVanguard_macOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A832708215672B29A865E59B = {
+			isa = PBXGroup;
+			children = (
+				27F51B0571C067E469B31989 /* Resources */,
+				5A48E591C5506317D65B6FB9 /* Sources */,
+				838655CCE7F08C39422D0229 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4B59732D0904F603E1C555C9 /* IronVanguard_iPadOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 05F423314CC560D4EA618F4B /* Build configuration list for PBXNativeTarget "IronVanguard_iPadOS" */;
+			buildPhases = (
+				39D98A62AE7260B7E18C0595 /* Sources */,
+				1F34CF4A81545B0CB10A81BB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IronVanguard_iPadOS;
+			packageProductDependencies = (
+			);
+			productName = IronVanguard_iPadOS;
+			productReference = 998C5BEF2592527D318D17B4 /* IronVanguard_iPadOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E76D2EB24F194B88D1563075 /* IronVanguard_macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E2CBDED977997CEB9D5C91C /* Build configuration list for PBXNativeTarget "IronVanguard_macOS" */;
+			buildPhases = (
+				7FED2D759E89C17B2AE0BDDA /* Sources */,
+				8CACF667642024CA2518592F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = IronVanguard_macOS;
+			packageProductDependencies = (
+			);
+			productName = IronVanguard_macOS;
+			productReference = 67BD43291083AEE0B31AD526 /* IronVanguard_macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		EFA8E444981A8AF879EAB941 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					4B59732D0904F603E1C555C9 = {
+						ProvisioningStyle = Automatic;
+					};
+					E76D2EB24F194B88D1563075 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 233D9301CA45D716FAAEF061 /* Build configuration list for PBXProject "IronVanguard" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A832708215672B29A865E59B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 838655CCE7F08C39422D0229 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E76D2EB24F194B88D1563075 /* IronVanguard_macOS */,
+				4B59732D0904F603E1C555C9 /* IronVanguard_iPadOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1F34CF4A81545B0CB10A81BB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0DDD918EF88619FB09E19CC2 /* Assets.xcassets in Resources */,
+				393A12896C080EAD09466B9E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8CACF667642024CA2518592F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E5408D4FF2CE457D059BA5B8 /* Assets.xcassets in Resources */,
+				B75A6D2500C7CE4EA4A151A6 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		39D98A62AE7260B7E18C0595 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				26A5214C02A5E93B87F6527A /* ContentView.swift in Sources */,
+				7B9C045D497601853880E478 /* GameScene.swift in Sources */,
+				B812016EAA2991A7C7D0A000 /* InputController.swift in Sources */,
+				B9E72369FBD4970257F733C2 /* IronVanguardApp.swift in Sources */,
+				A8C18541316A85B4A2C551AC /* SoundEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7FED2D759E89C17B2AE0BDDA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D52C632E3460A293B53497B /* ContentView.swift in Sources */,
+				3CC9ED756B9713C9736BE9A2 /* GameScene.swift in Sources */,
+				CEF58162FC0450AAF53A363D /* InputController.swift in Sources */,
+				E43172C201BA1E2BB499575A /* IronVanguardApp.swift in Sources */,
+				4BCB198CCB581EAFB56E9723 /* SoundEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		05CE81C2EF67A7E214032116 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.ironvanguard;
+				PRODUCT_NAME = IronVanguard;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		45334A29E445440ED64163C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		55AD01BF77030957708FDBD9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.ironvanguard;
+				PRODUCT_NAME = IronVanguard;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		62CA743961621AA5C0515D76 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.ironvanguard;
+				PRODUCT_NAME = IronVanguard;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		A2576EF09265893386918519 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.ironvanguard;
+				PRODUCT_NAME = IronVanguard;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		F84D4463E2BA7F494B2D723D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		05F423314CC560D4EA618F4B /* Build configuration list for PBXNativeTarget "IronVanguard_iPadOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62CA743961621AA5C0515D76 /* Debug */,
+				55AD01BF77030957708FDBD9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		233D9301CA45D716FAAEF061 /* Build configuration list for PBXProject "IronVanguard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				45334A29E445440ED64163C7 /* Debug */,
+				F84D4463E2BA7F494B2D723D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3E2CBDED977997CEB9D5C91C /* Build configuration list for PBXNativeTarget "IronVanguard_macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				05CE81C2EF67A7E214032116 /* Debug */,
+				A2576EF09265893386918519 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = EFA8E444981A8AF879EAB941 /* Project object */;
+}

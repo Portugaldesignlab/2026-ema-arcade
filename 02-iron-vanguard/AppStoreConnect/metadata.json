@@ -1,0 +1,36 @@
+{
+  "appName": "Iron Vanguard",
+  "subtitle": "Classic Run-and-Gun Arcade",
+  "bundleId": "com.emanuelmaia.ironvanguard",
+  "sku": "EMA2026-IRON-VANGUARD",
+  "version": "1.0.0",
+  "buildNumber": "1",
+  "platforms": [
+    "iPadOS 17.0+",
+    "macOS 14.0+"
+  ],
+  "primaryCategory": "Games > Action",
+  "secondaryCategory": "Games > Arcade",
+  "ageRating": "9+ (Infrequent/Mild Cartoon or Fantasy Violence)",
+  "priceTier": "Free (or $2.99 Premium Arcade)",
+  "promotionalText": "Lock and load! Blast through desert trenches, grab Heavy Machine Gun crates, toss arc grenades, and topple the Iron Walker Boss!",
+  "keywords": "run and gun,shooter,arcade,retro,action,side scroller,boss,ipad,macos,controller,offline",
+  "description": "Iron Vanguard delivers relentless side-scrolling run-and-gun action built natively for iPad and macOS.\n\nAdvance across war-torn desert trenches and industrial strongholds, collect Heavy Machine Gun supply crates, lob arc grenades over enemy lines, and dismantle the colossal Iron Walker at the end of every sector.\n\nFEATURES:\n\u2022 3 Intense Combat Sectors culminating in multi-pattern Iron Walker boss battles\n\u2022 Rapid-fire weapon pickups, directional aiming, and arc grenades\n\u2022 Procedural retro sound effects & particle explosions at 60 FPS\n\u2022 Keyboard, Game Controller, and iPad Touch Controls\n\u2022 100% Offline \u2014 no ads, no trackers, no IAPs",
+  "urls": {
+    "marketingUrl": "https://ema-2026-arcade.vercel.app/games/iron-vanguard",
+    "supportUrl": "https://ema-2026-arcade.vercel.app/support",
+    "privacyPolicyUrl": "https://ema-2026-arcade.vercel.app/privacy"
+  },
+  "appPrivacy": {
+    "dataNotCollected": true,
+    "tracking": false,
+    "accessedApiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults (CA92.1 - Local High Scores)"
+    ]
+  },
+  "exportCompliance": {
+    "usesEncryption": false,
+    "itsAppUsesNonExemptEncryption": false
+  },
+  "copyright": "2026 EMA Studio"
+}

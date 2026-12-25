@@ -1,0 +1,433 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1E10C3A17732CB7757A9A865 /* ApexFoundryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B6A2A7592CD60CA8C98F0C4 /* ApexFoundryApp.swift */; };
+		41463E412092D7ADAD36778A /* ApexFoundryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B6A2A7592CD60CA8C98F0C4 /* ApexFoundryApp.swift */; };
+		63ADDFECAE191520549D34E5 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FAF47A1D5DACB7526EE8F48 /* SoundEngine.swift */; };
+		6CC355B3505EB962C97DBD1E /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE632A8CE060903EAA96DCFF /* GameScene.swift */; };
+		80A74267D7CBB1AE18F178EF /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FAF47A1D5DACB7526EE8F48 /* SoundEngine.swift */; };
+		815123C10702B0ABD437EB22 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB7493D34282C10DF7F90DC8 /* Assets.xcassets */; };
+		817A50B0F5D5A62251C7CA6D /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9640E81D228DBD99256C07B6 /* InputController.swift */; };
+		89DFA2F398EF9D4A7CCDFBF7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E77B2C52F8B84DD5F34F8A9A /* ContentView.swift */; };
+		931D30588B39DED690636A54 /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9640E81D228DBD99256C07B6 /* InputController.swift */; };
+		A48775CC38E45B9B127111A1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB7493D34282C10DF7F90DC8 /* Assets.xcassets */; };
+		A9C01BA38E99A7FAA859FC6C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 408549459F913237814FE099 /* PrivacyInfo.xcprivacy */; };
+		AA9AC840FCBFA58BE01C4F6A /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE632A8CE060903EAA96DCFF /* GameScene.swift */; };
+		D6EC886AF9A6E44646203565 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 408549459F913237814FE099 /* PrivacyInfo.xcprivacy */; };
+		DEDED7FE68BAFB636CF41470 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E77B2C52F8B84DD5F34F8A9A /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0B6A2A7592CD60CA8C98F0C4 /* ApexFoundryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApexFoundryApp.swift; sourceTree = "<group>"; };
+		2FAF47A1D5DACB7526EE8F48 /* SoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEngine.swift; sourceTree = "<group>"; };
+		408549459F913237814FE099 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		46C66343EDE9254E4E78ACB8 /* ApexFoundry_iPadOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ApexFoundry_iPadOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		76E5E358A004873532345567 /* ApexFoundry_macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ApexFoundry_macOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9640E81D228DBD99256C07B6 /* InputController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputController.swift; sourceTree = "<group>"; };
+		BB7493D34282C10DF7F90DC8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		CE632A8CE060903EAA96DCFF /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		E77B2C52F8B84DD5F34F8A9A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		41857F0C0428A77F9BC93734 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				BB7493D34282C10DF7F90DC8 /* Assets.xcassets */,
+				408549459F913237814FE099 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8162799F0E7CC6688A1E9288 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				46C66343EDE9254E4E78ACB8 /* ApexFoundry_iPadOS.app */,
+				76E5E358A004873532345567 /* ApexFoundry_macOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B47CAE700CC538BB6C4E628B /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				0B6A2A7592CD60CA8C98F0C4 /* ApexFoundryApp.swift */,
+				E77B2C52F8B84DD5F34F8A9A /* ContentView.swift */,
+				CE632A8CE060903EAA96DCFF /* GameScene.swift */,
+				9640E81D228DBD99256C07B6 /* InputController.swift */,
+				2FAF47A1D5DACB7526EE8F48 /* SoundEngine.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		F8CD47A5F37F8FBB06FD71FB = {
+			isa = PBXGroup;
+			children = (
+				41857F0C0428A77F9BC93734 /* Resources */,
+				B47CAE700CC538BB6C4E628B /* Sources */,
+				8162799F0E7CC6688A1E9288 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		965BFB00AAA38C22F39DCA3C /* ApexFoundry_iPadOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7EEAFF9F87BC1CC3316BBC10 /* Build configuration list for PBXNativeTarget "ApexFoundry_iPadOS" */;
+			buildPhases = (
+				679FE309BFE6E9210C3D3E9E /* Sources */,
+				F83A24015E29771D78FD56DC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ApexFoundry_iPadOS;
+			packageProductDependencies = (
+			);
+			productName = ApexFoundry_iPadOS;
+			productReference = 46C66343EDE9254E4E78ACB8 /* ApexFoundry_iPadOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FB402D703EE8651B184E592D /* ApexFoundry_macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 790C1EEA3C989AB574A1390D /* Build configuration list for PBXNativeTarget "ApexFoundry_macOS" */;
+			buildPhases = (
+				B3B6C9697FAA93F0E492CFEE /* Sources */,
+				B68D1E7F0D9FC748845C27A7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ApexFoundry_macOS;
+			packageProductDependencies = (
+			);
+			productName = ApexFoundry_macOS;
+			productReference = 76E5E358A004873532345567 /* ApexFoundry_macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		569EB8392EE5D133C01064D0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					965BFB00AAA38C22F39DCA3C = {
+						ProvisioningStyle = Automatic;
+					};
+					FB402D703EE8651B184E592D = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 944688FAF9964E0606F0780D /* Build configuration list for PBXProject "ApexFoundry" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F8CD47A5F37F8FBB06FD71FB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8162799F0E7CC6688A1E9288 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FB402D703EE8651B184E592D /* ApexFoundry_macOS */,
+				965BFB00AAA38C22F39DCA3C /* ApexFoundry_iPadOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B68D1E7F0D9FC748845C27A7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				815123C10702B0ABD437EB22 /* Assets.xcassets in Resources */,
+				A9C01BA38E99A7FAA859FC6C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F83A24015E29771D78FD56DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A48775CC38E45B9B127111A1 /* Assets.xcassets in Resources */,
+				D6EC886AF9A6E44646203565 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		679FE309BFE6E9210C3D3E9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E10C3A17732CB7757A9A865 /* ApexFoundryApp.swift in Sources */,
+				89DFA2F398EF9D4A7CCDFBF7 /* ContentView.swift in Sources */,
+				AA9AC840FCBFA58BE01C4F6A /* GameScene.swift in Sources */,
+				931D30588B39DED690636A54 /* InputController.swift in Sources */,
+				63ADDFECAE191520549D34E5 /* SoundEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3B6C9697FAA93F0E492CFEE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				41463E412092D7ADAD36778A /* ApexFoundryApp.swift in Sources */,
+				DEDED7FE68BAFB636CF41470 /* ContentView.swift in Sources */,
+				6CC355B3505EB962C97DBD1E /* GameScene.swift in Sources */,
+				817A50B0F5D5A62251C7CA6D /* InputController.swift in Sources */,
+				80A74267D7CBB1AE18F178EF /* SoundEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2B78AEAB2E7A1E5E7AD8C32C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.apexfoundry;
+				PRODUCT_NAME = ApexFoundry;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		3B7C0C74D61C6E3F51301D9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.apexfoundry;
+				PRODUCT_NAME = ApexFoundry;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		9D56B6F47013203534FD0CA2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A2B9597B23CD6F9E5A7056DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C92C3FB721BB09002381E716 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.apexfoundry;
+				PRODUCT_NAME = ApexFoundry;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		ED9AAD2CD30ABA9B886C8C24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.apexfoundry;
+				PRODUCT_NAME = ApexFoundry;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		790C1EEA3C989AB574A1390D /* Build configuration list for PBXNativeTarget "ApexFoundry_macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B7C0C74D61C6E3F51301D9A /* Debug */,
+				2B78AEAB2E7A1E5E7AD8C32C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7EEAFF9F87BC1CC3316BBC10 /* Build configuration list for PBXNativeTarget "ApexFoundry_iPadOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C92C3FB721BB09002381E716 /* Debug */,
+				ED9AAD2CD30ABA9B886C8C24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		944688FAF9964E0606F0780D /* Build configuration list for PBXProject "ApexFoundry" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2B9597B23CD6F9E5A7056DE /* Debug */,
+				9D56B6F47013203534FD0CA2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 569EB8392EE5D133C01064D0 /* Project object */;
+}

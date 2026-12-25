@@ -1,0 +1,433 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		247ADAE134E75C90428DFD04 /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06F57B3AE724DAEBB9367E7 /* InputController.swift */; };
+		4324AB5E5C302548A134C660 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 63F3F40F5A6BF29BA39AC308 /* Assets.xcassets */; };
+		4F402D604DFE2A3199987881 /* InputController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A06F57B3AE724DAEBB9367E7 /* InputController.swift */; };
+		56E23D04381A5599A6E59CDD /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2503FE0C0F23CCE0DA55B97F /* SoundEngine.swift */; };
+		6203275CA1CCB4CC0EEC5D23 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6A74CE8DD5DF3EF195A5F55 /* ContentView.swift */; };
+		738AD904F4D0438C84746187 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BA16128941C68311664E22A0 /* PrivacyInfo.xcprivacy */; };
+		9E18D2830B3AF5A61ABB0EB1 /* SoundEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2503FE0C0F23CCE0DA55B97F /* SoundEngine.swift */; };
+		A5A166505236618B18B15D75 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 63F3F40F5A6BF29BA39AC308 /* Assets.xcassets */; };
+		A74C023083734BFCBACBAE24 /* BarrelPeakApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AB34C7265D1C448731510F8 /* BarrelPeakApp.swift */; };
+		C83CF320BB97FEAC55B64686 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 032F673553A73EB9ED54C4D4 /* GameScene.swift */; };
+		E4368008561A1F307D8436F4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E6A74CE8DD5DF3EF195A5F55 /* ContentView.swift */; };
+		ED89E8F1B4BC2B7482527476 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 032F673553A73EB9ED54C4D4 /* GameScene.swift */; };
+		F78CBF61ED7597980453D78D /* BarrelPeakApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8AB34C7265D1C448731510F8 /* BarrelPeakApp.swift */; };
+		F908FE1ABDE7CBC78741F1FF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = BA16128941C68311664E22A0 /* PrivacyInfo.xcprivacy */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		032F673553A73EB9ED54C4D4 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		2503FE0C0F23CCE0DA55B97F /* SoundEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SoundEngine.swift; sourceTree = "<group>"; };
+		33C2F4DE70C63A8297C3ED7B /* BarrelPeak_macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BarrelPeak_macOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		63F3F40F5A6BF29BA39AC308 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8AB34C7265D1C448731510F8 /* BarrelPeakApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BarrelPeakApp.swift; sourceTree = "<group>"; };
+		95B5290CF7F601E9CA7B1FA4 /* BarrelPeak_iPadOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = BarrelPeak_iPadOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A06F57B3AE724DAEBB9367E7 /* InputController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputController.swift; sourceTree = "<group>"; };
+		BA16128941C68311664E22A0 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E6A74CE8DD5DF3EF195A5F55 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		7901E0F04176124289647FA2 = {
+			isa = PBXGroup;
+			children = (
+				FC357DE24219FE41B60CEFFB /* Resources */,
+				7D7538BCC6BD10392F4B852D /* Sources */,
+				AE0E8D3FA0BB3FDE8FF0C177 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7D7538BCC6BD10392F4B852D /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				8AB34C7265D1C448731510F8 /* BarrelPeakApp.swift */,
+				E6A74CE8DD5DF3EF195A5F55 /* ContentView.swift */,
+				032F673553A73EB9ED54C4D4 /* GameScene.swift */,
+				A06F57B3AE724DAEBB9367E7 /* InputController.swift */,
+				2503FE0C0F23CCE0DA55B97F /* SoundEngine.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		AE0E8D3FA0BB3FDE8FF0C177 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				95B5290CF7F601E9CA7B1FA4 /* BarrelPeak_iPadOS.app */,
+				33C2F4DE70C63A8297C3ED7B /* BarrelPeak_macOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FC357DE24219FE41B60CEFFB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				63F3F40F5A6BF29BA39AC308 /* Assets.xcassets */,
+				BA16128941C68311664E22A0 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0C375E4A0E59298B8A95661D /* BarrelPeak_iPadOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DA633EB1B20AEB7372A8086D /* Build configuration list for PBXNativeTarget "BarrelPeak_iPadOS" */;
+			buildPhases = (
+				392D22AF7434F71E9B23C07A /* Sources */,
+				76D312C8AFA0696FB79B4874 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BarrelPeak_iPadOS;
+			packageProductDependencies = (
+			);
+			productName = BarrelPeak_iPadOS;
+			productReference = 95B5290CF7F601E9CA7B1FA4 /* BarrelPeak_iPadOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EE19B68BD98F31D4D08368AE /* BarrelPeak_macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BEB51FC5F46A1C350B2047B4 /* Build configuration list for PBXNativeTarget "BarrelPeak_macOS" */;
+			buildPhases = (
+				0CBC57BFC48662B1747036CE /* Sources */,
+				B50606EBFD6F3883BBF9BDFA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BarrelPeak_macOS;
+			packageProductDependencies = (
+			);
+			productName = BarrelPeak_macOS;
+			productReference = 33C2F4DE70C63A8297C3ED7B /* BarrelPeak_macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E2F1AEA321F4579A4DB4E28D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0C375E4A0E59298B8A95661D = {
+						ProvisioningStyle = Automatic;
+					};
+					EE19B68BD98F31D4D08368AE = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = DE5F99D32E7EB4BB48D0B8AC /* Build configuration list for PBXProject "BarrelPeak" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7901E0F04176124289647FA2;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AE0E8D3FA0BB3FDE8FF0C177 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				EE19B68BD98F31D4D08368AE /* BarrelPeak_macOS */,
+				0C375E4A0E59298B8A95661D /* BarrelPeak_iPadOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		76D312C8AFA0696FB79B4874 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A5A166505236618B18B15D75 /* Assets.xcassets in Resources */,
+				738AD904F4D0438C84746187 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B50606EBFD6F3883BBF9BDFA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4324AB5E5C302548A134C660 /* Assets.xcassets in Resources */,
+				F908FE1ABDE7CBC78741F1FF /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0CBC57BFC48662B1747036CE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A74C023083734BFCBACBAE24 /* BarrelPeakApp.swift in Sources */,
+				6203275CA1CCB4CC0EEC5D23 /* ContentView.swift in Sources */,
+				C83CF320BB97FEAC55B64686 /* GameScene.swift in Sources */,
+				247ADAE134E75C90428DFD04 /* InputController.swift in Sources */,
+				56E23D04381A5599A6E59CDD /* SoundEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		392D22AF7434F71E9B23C07A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F78CBF61ED7597980453D78D /* BarrelPeakApp.swift in Sources */,
+				E4368008561A1F307D8436F4 /* ContentView.swift in Sources */,
+				ED89E8F1B4BC2B7482527476 /* GameScene.swift in Sources */,
+				4F402D604DFE2A3199987881 /* InputController.swift in Sources */,
+				9E18D2830B3AF5A61ABB0EB1 /* SoundEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		4EF71BF669D552C84617C659 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.barrelpeak;
+				PRODUCT_NAME = BarrelPeak;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Debug;
+		};
+		82E3BEE8D44F05A2F8F914DD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C0918F59E53A60E2C013D16F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.barrelpeak;
+				PRODUCT_NAME = BarrelPeak;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 2;
+			};
+			name = Release;
+		};
+		C9750801BD6437A718944206 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.barrelpeak;
+				PRODUCT_NAME = BarrelPeak;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		DCCAA0811183314341880544 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E0AB9219F04A5E2CD06C0710 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/macOS.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.emanuelmaia.barrelpeak;
+				PRODUCT_NAME = BarrelPeak;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BEB51FC5F46A1C350B2047B4 /* Build configuration list for PBXNativeTarget "BarrelPeak_macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0AB9219F04A5E2CD06C0710 /* Debug */,
+				C9750801BD6437A718944206 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DA633EB1B20AEB7372A8086D /* Build configuration list for PBXNativeTarget "BarrelPeak_iPadOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4EF71BF669D552C84617C659 /* Debug */,
+				C0918F59E53A60E2C013D16F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DE5F99D32E7EB4BB48D0B8AC /* Build configuration list for PBXProject "BarrelPeak" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				82E3BEE8D44F05A2F8F914DD /* Debug */,
+				DCCAA0811183314341880544 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E2F1AEA321F4579A4DB4E28D /* Project object */;
+}

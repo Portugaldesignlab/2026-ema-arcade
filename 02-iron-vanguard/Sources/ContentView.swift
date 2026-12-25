@@ -1,10 +1,14 @@
 import SpriteKit
 import SwiftUI
 
+final class SceneHolder: ObservableObject {
+    var scene: GameScene?
+}
+
 struct ContentView: View {
     @StateObject private var hud = GameHUDState(highScoreKey: "com.emanuelmaia.ironvanguard.highScore")
     @StateObject private var input = ArcadeInput()
-    @State private var scene: GameScene?
+    @StateObject private var holder = SceneHolder()
 
     private let accent = Color(red: 0.96, green: 0.64, blue: 0.38)
 
@@ -12,7 +16,7 @@ struct ContentView: View {
         ZStack {
             Color(red: 0.06, green: 0.07, blue: 0.11).ignoresSafeArea()
 
-            if let scene {
+            if let scene = holder.scene {
                 SpriteView(scene: scene)
                     .ignoresSafeArea()
             }
@@ -88,12 +92,13 @@ struct ContentView: View {
             }
         }
         .onAppear {
-            if scene == nil {
+            if holder.scene == nil {
                 let s = GameScene(size: CGSize(width: 960, height: 600))
                 s.scaleMode = .aspectFit
                 s.hud = hud
                 s.input = input
-                scene = s
+                holder.objectWillChange.send()
+                holder.scene = s
                 input.onPauseToggle = { togglePause() }
                 input.onRestart = { startNewGame() }
             }
@@ -207,12 +212,12 @@ struct ContentView: View {
 
     private func startNewGame() {
         input.resetButtons()
-        scene?.startGame()
+        holder.scene?.startGame()
     }
 
     private func togglePause() {
         guard hud.mode == .playing || hud.mode == .paused else { return }
-        scene?.togglePause()
+        holder.scene?.togglePause()
     }
 
     private func toggleMute() {

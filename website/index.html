@@ -1,142 +1,158 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026 EMA — Musical &amp; Sensory Games for Toddlers (iPad &amp; macOS)</title>
-  <meta name="description" content="Five original, ad-free Montessori musical and sensory educational games for toddlers on iPad and Mac. Try every rendered musical plate live in your browser." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home — 2026 EMA Arcade</title>
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="/">
-        <span class="brand-mark" aria-hidden="true">♪</span>
-        <span>2026 EMA <small>Musical Play</small></span>
-      </a>
-      <nav class="site-nav" aria-label="Primary">
-        <a href="#games">5 Musical Plates</a>
-        <a href="#studio-playground">Live Play</a>
-        <a href="#parents">For Parents</a>
-        <a href="/privacy">Kids Privacy</a>
-        <a href="/support">Support</a>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="/">2026 <span>EMA</span> ARCADE</a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="/#games">5 Games</a>
+        <a href="/support">Support &amp; Controls</a>
+        <a href="/privacy">Privacy Policy</a>
       </nav>
     </div>
   </header>
-
   <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="pill-row">
-            <span class="pill">iPadOS 17+ &amp; macOS 14+</span>
-            <span class="pill pill-sage">App Store Kids · Ages 5 &amp; Under</span>
-            <span class="pill pill-warm">Zero Ads · 100% Offline</span>
-          </div>
-          <h1>Five original musical worlds crafted for toddler senses.</h1>
-          <p class="hero-lead">
-            Warm Montessori wooden instruments, plush storybook friends, and zero-fail pentatonic harmony —
-            designed to nurture counting, colors, shapes, animal timbres, and early phonics on iPad and Mac.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#studio-playground">Play the Musical Plates Live</a>
-            <a class="btn btn-secondary" href="#games">Explore All 5 Apps</a>
-          </div>
-        </div>
-
-        <div class="hero-showcase">
-          <figure class="hero-plate-card">
-            <img src="/plates/01-number-marimba.jpg" alt="Number Marimba 3D rendered wooden musical plate with plush teddy bear" fetchpriority="high" />
-            <figcaption>
-              <strong>Flagship Suite · 2026 EMA</strong>
-              <span>Universal Purchase for iPad &amp; Mac</span>
-            </figcaption>
-          </figure>
-        </div>
+    <section class="wrap hero">
+      <div class="pill">APP STORE READY · IPADOS 17+ &amp; MACOS 14+</div>
+      <h1>Five Original Nostalgic<br/>Arcade Platformers</h1>
+      <p>Built natively in SwiftUI &amp; SpriteKit with zero ads, zero tracking, 60 FPS gameplay, procedural chiptune audio, and full Keyboard, iPad Touch, and Game Controller support.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#games">Explore All 5 Games</a>
+        <a class="btn btn-ghost" href="/support">Controls &amp; Support</a>
       </div>
     </section>
 
-    <section id="studio-playground" class="playground-section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">Interactive Web Audio Preview</span>
-            <h2>Tap &amp; Play Every Rendered Musical Plate</h2>
-          </div>
-          <label class="voice-toggle">
-            <input type="checkbox" id="voice-toggle" checked />
-            <span>Spoken toddler voice labels</span>
-          </label>
-        </div>
-
-        <div class="plate-tabs" role="tablist" aria-label="Choose a musical game plate" id="plate-tabs"></div>
-
-        <div class="active-plate-stage" id="active-plate-stage">
-          <div class="stage-visual">
-            <img id="stage-image" src="/plates/01-number-marimba.jpg" alt="Active game musical plate" />
-            <div class="stage-badge" id="stage-badge">01 · Counting 1–10</div>
-          </div>
-          <div class="stage-controls">
-            <div class="stage-meta">
-              <h3 id="stage-title">Number Marimba</h3>
-              <p id="stage-desc"></p>
-              <div class="meta-chips" id="stage-chips"></div>
+    <section id="games" class="wrap">
+      <div class="grid">
+        
+        <article class="card">
+          <div class="card-head">
+            <img class="icon" src="/icons/01-barrel-peak.png" alt="Barrel Peak App Icon" width="72" height="72" />
+            <div>
+              <h2 style="color:#FF5A36">Barrel Peak</h2>
+              <p class="sub">Retro Foundry Vertical Climber</p>
             </div>
-            <div class="pad-grid" id="pad-grid" aria-live="polite"></div>
-            <p class="stage-hint">Tip: Tap any pad (or press number keys 1–6 on your Mac keyboard) to hear pentatonic audio + spoken learning cues.</p>
           </div>
-        </div>
+          <p style="margin:0;color:var(--muted);font-size:0.95rem;">Climb steel girders, dodge rolling oil drums, smash hazards with the Power Hammer, and rescue the golden canary.</p>
+          <div class="meta-row">
+            <span class="tag">iPadOS 17+</span>
+            <span class="tag">macOS 14+</span>
+            <span class="tag">Age 4+</span>
+            <span class="tag">100% Offline</span>
+          </div>
+          <div class="controls-box">Arrows / WASD: Move & Climb · Space: Jump · P / Esc: Pause · R: Restart</div>
+          <div style="margin-top:auto;padding-top:6px;">
+            <a class="btn btn-ghost" style="width:100%;" href="/games/barrel-peak">View Game &amp; App Store Specs →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <img class="icon" src="/icons/02-iron-vanguard.png" alt="Iron Vanguard App Icon" width="72" height="72" />
+            <div>
+              <h2 style="color:#F4A261">Iron Vanguard</h2>
+              <p class="sub">Classic Run-and-Gun Arcade</p>
+            </div>
+          </div>
+          <p style="margin:0;color:var(--muted);font-size:0.95rem;">Advance through desert trenches, grab Heavy Machine Gun supply crates, arc grenades, and topple the Iron Walker Boss.</p>
+          <div class="meta-row">
+            <span class="tag">iPadOS 17+</span>
+            <span class="tag">macOS 14+</span>
+            <span class="tag">Age 9+</span>
+            <span class="tag">100% Offline</span>
+          </div>
+          <div class="controls-box">Arrows / WASD: Move & Aim Up · Space: Jump · Z / J: Fire · X / K: Grenade</div>
+          <div style="margin-top:auto;padding-top:6px;">
+            <a class="btn btn-ghost" style="width:100%;" href="/games/iron-vanguard">View Game &amp; App Store Specs →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <img class="icon" src="/icons/03-canopy-climber.png" alt="Canopy Climber App Icon" width="72" height="72" />
+            <div>
+              <h2 style="color:#A7E831">Canopy Climber</h2>
+              <p class="sub">Jungle Vine & Totem Arcade</p>
+            </div>
+          </div>
+          <p style="margin:0;color:var(--muted);font-size:0.95rem;">Scale hanging jungle vines, air-dash past snapping beetles, collect golden coconuts, and claim the Sun Idol Shrine.</p>
+          <div class="meta-row">
+            <span class="tag">iPadOS 17+</span>
+            <span class="tag">macOS 14+</span>
+            <span class="tag">Age 4+</span>
+            <span class="tag">100% Offline</span>
+          </div>
+          <div class="controls-box">Arrows / WASD: Move & Climb Vines · Space: Leap · Z / J: Air Dash</div>
+          <div style="margin-top:auto;padding-top:6px;">
+            <a class="btn btn-ghost" style="width:100%;" href="/games/canopy-climber">View Game &amp; App Store Specs →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <img class="icon" src="/icons/04-steel-trench.png" alt="Steel Trench App Icon" width="72" height="72" />
+            <div>
+              <h2 style="color:#38BDF8">Steel Trench</h2>
+              <p class="sub">Armored Mini-Tank Assault</p>
+            </div>
+          </div>
+          <p style="margin:0;color:var(--muted);font-size:0.95rem;">Pilot the hopping Iron Beetle mini-tank or eject on foot to rescue captive engineers and demolish the Rail-Cannon Boss Train.</p>
+          <div class="meta-row">
+            <span class="tag">iPadOS 17+</span>
+            <span class="tag">macOS 14+</span>
+            <span class="tag">Age 9+</span>
+            <span class="tag">100% Offline</span>
+          </div>
+          <div class="controls-box">Arrows / WASD: Drive · Space: Hop · Z / J: Vulcan · X / K: Cannon · E: Eject/Board</div>
+          <div style="margin-top:auto;padding-top:6px;">
+            <a class="btn btn-ghost" style="width:100%;" href="/games/steel-trench">View Game &amp; App Store Specs →</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <img class="icon" src="/icons/05-apex-foundry.png" alt="Apex Foundry App Icon" width="72" height="72" />
+            <div>
+              <h2 style="color:#EC4899">Apex Foundry</h2>
+              <p class="sub">Vertical Run-and-Gun Spire</p>
+            </div>
+          </div>
+          <p style="margin:0;color:var(--muted);font-size:0.95rem;">Vertical platforming meets plasma firepower! Ride conveyor decks, launch off spring pads, and shatter the Core Sentinel.</p>
+          <div class="meta-row">
+            <span class="tag">iPadOS 17+</span>
+            <span class="tag">macOS 14+</span>
+            <span class="tag">Age 9+</span>
+            <span class="tag">100% Offline</span>
+          </div>
+          <div class="controls-box">Arrows / WASD: Move & Climb · Space: Jump · Z / J: Plasma · X / K: Overdrive EMP</div>
+          <div style="margin-top:auto;padding-top:6px;">
+            <a class="btn btn-ghost" style="width:100%;" href="/games/apex-foundry">View Game &amp; App Store Specs →</a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section id="games" class="games-section">
-      <div class="container">
-        <div class="section-head">
-          <div>
-            <span class="eyebrow">App Store Lineup</span>
-            <h2>The Complete 5-Game Collection</h2>
-          </div>
-        </div>
-        <div class="games-grid" id="games-grid"></div>
+    <section class="wrap section">
+      <h2>Engineered for Apple App Store Compliance</h2>
+      <p style="color:var(--muted);max-width:700px;">Every title in the 2026 EMA Arcade Collection ships with native Xcode projects, Apple Privacy Manifests, macOS App Sandbox entitlements, and automated compliance verification.</p>
+      <div class="specs-grid">
+        <div class="spec"><strong>Privacy First (Data Not Collected)</strong><span>Zero analytics, zero third-party SDKs, and explicit PrivacyInfo.xcprivacy (CA92.1) for local high scores only.</span></div>
+        <div class="spec"><strong>Universal Input Parity</strong><span>Play seamlessly with macOS keyboards, iPad touch arcade controls, or MFi / PlayStation / Xbox controllers.</span></div>
+        <div class="spec"><strong>Export Compliance Ready</strong><span>ITSAppUsesNonExemptEncryption set to NO across all 5 bundles for streamlined App Store Connect uploads.</span></div>
+        <div class="spec"><strong>100% Original IP &amp; Audio</strong><span>Custom procedural pixel-art icons, SpriteKit graphics, and real-time AVAudioEngine retro sound synthesis.</span></div>
       </div>
     </section>
-
-    <section id="parents" class="parents-section">
-      <div class="container">
-        <div class="parents-card">
-          <div>
-            <span class="eyebrow">App Store Guideline 1.3 · Kids Category</span>
-            <h2>Built for Peace of Mind</h2>
-            <p>
-              Every 2026 EMA app is engineered from day one for Apple’s strictest Kids Category standards:
-              zero third-party analytics, zero ads, zero tracking, soft-knee audio limiting for sensitive ears,
-              and a spelled-word Parental Gate guarding every external link.
-            </p>
-          </div>
-          <ul class="trust-list">
-            <li><strong>Universal Purchase</strong><span>Buy once on App Store — play seamlessly on both iPad and Mac.</span></li>
-            <li><strong>Data Not Collected</strong><span>100% offline play with empty PrivacyInfo.xcprivacy data collection.</span></li>
-            <li><strong>Pentatonic Harmony</strong><span>Impossible to play a harsh note — every multi-finger chord sounds warm.</span></li>
-            <li><strong>Montessori Pacing</strong><span>Zero timers, zero failure buzzers, calm tactile studio aesthetics.</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© 2026 EMA Musical Play Studio · iPadOS &amp; macOS Educational Apps</p>
-      <div class="footer-links">
+    </main>
+  <footer>
+    <div class="wrap foot-inner">
+      <div>© 2026 EMA Studio. All 5 titles are 100% original native iPadOS &amp; macOS arcade games.</div>
+      <div style="display:flex;gap:18px;">
         <a href="/privacy">Privacy Policy</a>
-        <a href="/support">App Support</a>
+        <a href="/support">Support</a>
       </div>
     </div>
   </footer>
-
-  <script type="module" src="/app.js"></script>
 </body>
 </html>

@@ -1,0 +1,36 @@
+{
+  "appName": "Canopy Climber",
+  "subtitle": "Jungle Vine & Totem Arcade",
+  "bundleId": "com.emanuelmaia.canopyclimber",
+  "sku": "EMA2026-CANOPY-CLIMBER",
+  "version": "1.0.0",
+  "buildNumber": "1",
+  "platforms": [
+    "iPadOS 17.0+",
+    "macOS 14.0+"
+  ],
+  "primaryCategory": "Games > Arcade",
+  "secondaryCategory": "Games > Family",
+  "ageRating": "4+",
+  "priceTier": "Free (or $2.99 Premium Arcade)",
+  "promotionalText": "Swing across jungle vines, dash past snapping beetles, collect golden coconuts, and claim the Sun Idol Shrine!",
+  "keywords": "jungle,vine,climber,platformer,arcade,retro,totem,family,ipad,macos,offline",
+  "description": "Canopy Climber is an energetic treetop vine-climbing arcade platformer designed for iPad and macOS.\n\nScale towering jungle vines, leap across ancient wooden totems, dodge patrolling beetles and falling spiky pods, and use your air-dash to reach hidden golden coconuts on your way to the Sun Idol Shrine.\n\nFEATURES:\n\u2022 3 Lush Treetop Temples with increasing speed and vertical hazards\n\u2022 Fluid vine-climbing, leap-off momentum, and mid-air dash\n\u2022 Crisp procedural retro visuals and chiptune audio\n\u2022 Keyboard, Game Controller, and iPad Touch Arcade Controls\n\u2022 Privacy-first: zero analytics, zero ads, works completely offline",
+  "urls": {
+    "marketingUrl": "https://ema-2026-arcade.vercel.app/games/canopy-climber",
+    "supportUrl": "https://ema-2026-arcade.vercel.app/support",
+    "privacyPolicyUrl": "https://ema-2026-arcade.vercel.app/privacy"
+  },
+  "appPrivacy": {
+    "dataNotCollected": true,
+    "tracking": false,
+    "accessedApiCategories": [
+      "NSPrivacyAccessedAPICategoryUserDefaults (CA92.1 - Local High Scores)"
+    ]
+  },
+  "exportCompliance": {
+    "usesEncryption": false,
+    "itsAppUsesNonExemptEncryption": false
+  },
+  "copyright": "2026 EMA Studio"
+}
